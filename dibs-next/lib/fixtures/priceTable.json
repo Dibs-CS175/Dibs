@@ -4,7 +4,7 @@
     "startsAt": "2027-03-01T00:00:00-08:00",
     "endsAt": "2028-02-29T23:59:59-08:00",
     "itemStandardCents": 4900,
-    "itemLargeCents": 6900,
+    "itemLargeCents": 7900,
     "standardBoxRule": {
       "maxInches": [18, 18, 24],
       "maxPounds": 50
@@ -85,7 +85,7 @@
     "startsAt": "2028-03-01T00:00:00-08:00",
     "endsAt": "2029-02-28T23:59:59-08:00",
     "itemStandardCents": 4900,
-    "itemLargeCents": 6900,
+    "itemLargeCents": 7900,
     "standardBoxRule": {
       "maxInches": [18, 18, 24],
       "maxPounds": 50
